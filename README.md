@@ -2,7 +2,7 @@
 
 Target architecture specifications for the Sierp and Sierp-T languages.
 
-S-32 — a binary architecture (word = 32 bits, int = 32, long = 64).
+S-32 — a binary architecture (int = 32 bits, long = 64 bits).
 S-T-27 — a ternary architecture (word = 27 trits, balanced ternary
 arithmetic).
 
